@@ -1,4 +1,3 @@
-<h1 align='center'> Dzień dobry! 👋🏾</h1>
 <p align='center'>
 I'm Nick, and I like to build things 💻.
 </p>
