@@ -29,11 +29,11 @@ Senior software engineer on the platform team at **Activated Insights**: mostly 
 ### `$ tail ~/blog`
 
 <!-- BLOG-POST-LIST:START -->
-- [My YouTube Journey Over the Last Year](https://nickkelly.info/blog/youtube-journey)
-- [Bumpershot: A Daily Trick-Shot Game for Reddit](https://nickkelly.info/blog/bumpershot)
-- [2024 Wrap Up](https://nickkelly.info/blog/2024-wrap-up)
-- [Python API Clients and Modern Tooling](https://nickkelly.info/blog/python-coingecko)
-- [Finally Committed to Hugo](https://nickkelly.info/blog/hugo-discovery)
+- [My YouTube Journey Over the Last Year](https://nickkelly.info/blog/youtube-journey/)
+- [Bumpershot: A Daily Trick-Shot Game for Reddit](https://nickkelly.info/blog/bumpershot/)
+- [2024 Wrap Up](https://nickkelly.info/blog/2024-wrap-up/)
+- [Python API Clients and Modern Tooling](https://nickkelly.info/blog/python-coingecko/)
+- [Finally Committed to Hugo](https://nickkelly.info/blog/hugo-discovery/)
 <!-- BLOG-POST-LIST:END -->
 
 ### `$ after-hours`
