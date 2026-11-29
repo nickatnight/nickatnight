@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: gautamkrishnar/blog-post-workflow@v1
+      - uses: nickatnight/blog-feed-action@v1
         with:
           feed_list: "https://nickkelly.info/rss.xml"
           max_post_count: 5
