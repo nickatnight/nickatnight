@@ -12,7 +12,7 @@
 
 ### `$ whoami`
 
-Senior software engineer on the platform team at **Activated Insights**: mostly backend, some frontend, a little devops, and right now leading our data lakehouse build. SDSU Computer Engineering, San Diego native, living in San Francisco. Previously at Carta and Kellton Tech.
+Senior software engineer on the platform team at **Activated Insights**: mostly backend, some frontend, a little devops, and right now building out our next gen integrations engine and API. SDSU Computer Engineering, San Diego native, living in San Francisco. Previously at Carta and Kellton Tech.
 
 ### `$ ls ~/projects`
 
