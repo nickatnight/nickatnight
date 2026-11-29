@@ -41,3 +41,5 @@ Senior software engineer on the platform team at **Activated Insights**: mostly 
 <a href="https://www.youtube.com/@cahtzmusic"><img align="right" src="https://img.shields.io/badge/YouTube-@cahtzmusic-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube: @cahtzmusic"></a>
 
 Off the clock I'm **CAHTZ**, recording hour-long deep and melodic house sets at lookouts around San Francisco. Come hang out on [YouTube](https://www.youtube.com/@cahtzmusic).
+
+When it snows, you'll find me in the terrain parks at the Tahoe resorts, probably on my third lap through the jump line.
