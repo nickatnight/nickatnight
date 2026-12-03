@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1200&color=8B949E&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Nick.;Senior+software+engineer+%C2%B7+platform+%26+data.;I+got+%5Bre%5Dprogrammed+by+a+rogue+AI." alt="Hi, I'm Nick. Senior software engineer, platform & data.">
 </a>
 
-[nickkelly.info](https://nickkelly.info) · [blog](https://nickkelly.info/blog) · [projects](https://nickkelly.info/projects/) · [youtube](https://www.youtube.com/@cahtzmusic) · [linkedin](https://www.linkedin.com/in/nicholask/)
+[nickkelly.info](https://nickkelly.info) · [blog](https://nickkelly.info/blog) · [projects](https://nickkelly.info/projects/) · [youtube](https://www.youtube.com/@cahtzmusic)
 
 </div>
 
