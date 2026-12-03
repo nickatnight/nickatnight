@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1200&color=8B949E&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Nick.;Senior+software+engineer+%C2%B7+platform+%26+data.;I+got+%5Bre%5Dprogrammed+by+a+rogue+AI." alt="Hi, I'm Nick. Senior software engineer, platform & data.">
 </a>
 
-[nickkelly.info](https://nickkelly.info) · [blog](https://nickkelly.info/blog) · [projects](https://nickkelly.info/projects/) · [youtube](https://www.youtube.com/@cahtzmusic) · [x](https://x.com/__kmiz) · [linkedin](https://www.linkedin.com/in/nicholask/)
+[nickkelly.info](https://nickkelly.info) · [blog](https://nickkelly.info/blog) · [projects](https://nickkelly.info/projects/) · [youtube](https://www.youtube.com/@cahtzmusic)
 
 </div>
 
@@ -18,11 +18,11 @@ Senior software engineer on the platform team at **Activated Insights**: mostly 
 
 | Project | What | Stack |
 |---|---|---|
+| [**Clio**](https://nickkelly.info/projects/clio) `2026` | Ops dashboard for SyncStream: feed health, run drill-downs, setup wizard | React · Refine · TypeScript · Keycloak · nginx |
 | [**SyncStream**](https://nickkelly.info/projects/syncstream) `2026` | Integrations platform rebuilt in code, replacing a no-code tool | Python · Django · AWS · K8s · Terraform |
 | [**Data Lakehouse**](https://nickkelly.info/projects/data-lakehouse) `2025` | One analytics layer across eight SaaS products, built from scratch | Iceberg · Spark · Glue · Airbyte |
 | [**Survey Sample Pool**](https://nickkelly.info/projects/survey-sample-pool) `2024` | Participant pooling service fed by vendor webhooks | Django · Postgres · EventBridge · ArgoCD |
 | [**Integrations Platform**](https://nickkelly.info/projects/integrations-platform-1) `2023` | Monorepo framework on Prismatic to ship customer integrations faster | TypeScript · TurboRepo · JSONForms |
-| [**Scop**](https://nickkelly.info/projects/scop) `2021` | Property data gathering and modeling for real estate analysts | Django · React · Go · K8s |
 
 <sub>→ the full list lives at [nickkelly.info/projects](https://nickkelly.info/projects/)</sub>
 
